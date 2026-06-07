@@ -11,7 +11,7 @@ import os
 
 # Get the directory where main.py is located
 base_dir = os.path.dirname(os.path.abspath(__file__))
-image_path = os.path.join(base_dir, "Pages", "BG", "women circket.webp")
+image_path = os.path.join(base_dir, "Pages", "BG", "cric dashboard.jpeg")
 
 # Database setup is now handled independently via setup_database.py
 # print("Triggering database setup from main.py...", flush=True)
